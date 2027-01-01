@@ -60,7 +60,7 @@ Smart-Expense-Tracker/
 ├── database.sql
 ├── index.html
 ├── README.md
-├── ER-Diagram.png
+├── ER-Diagram.jpeg
 └── Screenshots/
     └── dashboard.png
 ```
